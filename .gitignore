@@ -1,0 +1,9 @@
+__pycache__/
+.idea
+.venv
+.DS_Store
+env/
+modulemap/  
+data/
+test_script.py  
+*.pdf
